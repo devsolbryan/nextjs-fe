@@ -5,6 +5,5 @@
   "/posts/[slug]/page": "app/posts/[slug]/page.js",
   "/posts/authors/page": "app/posts/authors/page.js",
   "/posts/categories/page": "app/posts/categories/page.js",
-  "/posts/page": "app/posts/page.js",
-  "/posts/tags/page": "app/posts/tags/page.js"
+  "/posts/page": "app/posts/page.js"
 }

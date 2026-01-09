@@ -5,13 +5,14 @@ type AppRoutes = "/" | "/pages" | "/pages/[slug]" | "/posts" | "/posts/[slug]" |
 type AppRouteHandlerRoutes = "/api/og" | "/api/revalidate"
 type PageRoutes = never
 type LayoutRoutes = "/"
-type RedirectRoutes = never
+type RedirectRoutes = "/admin"
 type RewriteRoutes = never
 type Routes = AppRoutes | PageRoutes | LayoutRoutes | RedirectRoutes | RewriteRoutes | AppRouteHandlerRoutes
 
 
 interface ParamMap {
   "/": {}
+  "/admin": {}
   "/api/og": {}
   "/api/revalidate": {}
   "/pages": {}
