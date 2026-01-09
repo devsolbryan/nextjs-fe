@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/BUrfano/Local%20Sites/headlessnext/nextjs-fe/components/back.tsx"],"sourcesContent":["\"use client\";\n\nimport { useRouter } from \"next/navigation\";\nimport { Button } from \"./ui/button\";\n\nexport default function BackButton() {\n  const router = useRouter();\n\n  return (\n    <Button variant=\"outline\" size=\"sm\" onClick={() => router.back()}>\n      Go Back\n    </Button>\n  );\n}\n"],"names":[],"mappings":";;;;;AAEA;AACA;;;AAHA;;;AAKe,SAAS;;IACtB,MAAM,SAAS,IAAA,iUAAS;IAExB,qBACE,4WAAC,wLAAM;QAAC,SAAQ;QAAU,MAAK;QAAK,SAAS,IAAM,OAAO,IAAI;kBAAI;;;;;;AAItE;GARwB;;QACP,iUAAS;;;KADF"}}]
+}

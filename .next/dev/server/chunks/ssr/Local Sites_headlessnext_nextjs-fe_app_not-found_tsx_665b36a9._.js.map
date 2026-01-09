@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/BUrfano/Local%20Sites/headlessnext/nextjs-fe/app/not-found.tsx"],"sourcesContent":["import { Section, Container } from \"@/components/craft\";\nimport { Button } from \"@/components/ui/button\";\n\nimport Link from \"next/link\";\n\nexport default function NotFound() {\n  return (\n    <Section>\n      <Container>\n        <div className=\"flex flex-col items-center justify-center min-h-[50vh] text-center\">\n          <h1 className=\"text-4xl font-bold mb-4\">404 - Page Not Found</h1>\n          <p className=\"mb-8\">\n            Sorry, the page you are looking for does not exist.\n          </p>\n          <Button asChild className=\"not-prose mt-6\">\n            <Link href=\"/\">Return Home</Link>\n          </Button>\n        </div>\n      </Container>\n    </Section>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;AACA;AAEA;;;;;AAEe,SAAS;IACtB,qBACE,6ZAAC,+KAAO;kBACN,cAAA,6ZAAC,iLAAS;sBACR,cAAA,6ZAAC;gBAAI,WAAU;;kCACb,6ZAAC;wBAAG,WAAU;kCAA0B;;;;;;kCACxC,6ZAAC;wBAAE,WAAU;kCAAO;;;;;;kCAGpB,6ZAAC,qLAAM;wBAAC,OAAO;wBAAC,WAAU;kCACxB,cAAA,6ZAAC,yWAAI;4BAAC,MAAK;sCAAI;;;;;;;;;;;;;;;;;;;;;;;;;;;AAM3B"}}]
+}
